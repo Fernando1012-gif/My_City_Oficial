@@ -1,0 +1,82 @@
+<resources>
+    <string name="state_name">Lugares</string>
+    <string name="recommendations_text">Recomendaciones</string>
+    <string name="recommended_place">Recomendado</string>
+
+    <string name="back_button">Atrás</string>
+
+    <string name="app_name">My City</string>
+    <string name="coffee_shops">Cafeterías</string>
+    <string name="restaurants">Restaurantes</string>
+    <string name="kid_places">Lugares para niños</string>
+    <string name="parks">Parques</string>
+    <string name="shopping_centers">Centros Comerciales</string>
+
+    <string name="categories_text">Categorías</string>
+
+    <string name="coffe_shop_title_1">Café Europa</string>
+    <string name="coffe_shop_detail_1">
+        Un clásico ubicado en los portales. Es el sitio tradicional para disfrutar de un café con vista directa a la Catedral.
+    </string>
+    <string name="coffe_shop_title_2">Luvina</string>
+    <string name="coffe_shop_detail_2">
+        Cafetería de ambiente tranquilo y cultural, perfecta para conversar o leer un libro cerca del Conservatorio de las Rosas.
+    </string>
+    <string name="coffe_shop_title_3">Panoli</string>
+    <string name="coffe_shop_detail_3">
+        Destaca por su excelente panadería y repostería. Un lugar muy agradable para desayunar o disfrutar de un postre por la tarde.
+    </string>
+
+    <string name="restaurant_title_1">San Miguelito</string>
+    <string name="restaurant_detail_1">
+        Restaurante icónico de la ciudad, conocido tanto por su gastronomía regional como por su decoración llena de arte y cultura.
+    </string>
+    <string name="restaurant_title_2">La Conspiración de 1809</string>
+    <string name="restaurant_detail_2">
+        Ubicado en una casona histórica en el centro, ofrece cocina mexicana de altura en un ambiente sobrio y elegante.
+    </string>
+    <string name="restaurant_title_3">Lu Cocina Michoacana</string>
+    <string name="restaurant_detail_3">
+        Especializado en ingredientes locales y recetas tradicionales con un toque contemporáneo, justo frente a la Catedral.
+    </string>
+
+    <string name="kid_friendly_place_title_1">Zoológico Benito Juárez</string>
+    <string name="kid_friendly_place_detail_1">
+        Uno de los zoológicos más importantes del país. Es extenso y cuenta con una gran variedad de especies, ideal para un recorrido familiar completo.
+    </string>
+    <string name="kid_friendly_place_title_2">Planetario de Morelia</string>
+    <string name="kid_friendly_place_detail_2">
+        Espacio educativo enfocado en la ciencia y la astronomía, con funciones atractivas para despertar la curiosidad de los niños.
+    </string>
+    <string name="kid_friendly_place_title_3">Parque 150</string>
+    <string name="kid_friendly_place_detail_3">
+        Un parque recreativo tradicional con juegos mecánicos y áreas verdes diseñadas específicamente para el entretenimiento infantil.
+    </string>
+
+    <string name="park_title_1">Bosque Cuauhtémoc</string>
+    <string name="park_detail_1">
+        El pulmón verde del centro histórico. Perfecto para caminar, visitar los museos cercanos o simplemente descansar bajo la sombra de los árboles.
+    </string>
+    <string name="park_title_2">Calzada Fray Antonio de San Miguel</string>
+    <string name="park_detail_2">
+        Un corredor peatonal empedrado muy agradable que conecta el santuario de Guadalupe con el Acueducto.
+    </string>
+    <string name="park_title_3">Arboreto de Morelia</string>
+    <string name="park_detail_3">
+        Un espacio dedicado a la conservación de árboles y plantas, ideal para quienes buscan un contacto más directo y tranquilo con la naturaleza.
+    </string>
+
+    <string name="shopping_center_title_1">Espacio Las Américas</string>
+    <string name="shopping_center_detail_1">
+        El centro comercial más concurrido de la ciudad, con una amplia oferta de tiendas de ropa, cine y zona de comida.
+    </string>
+    <string name="shopping_center_title_2">Paseo Altozano</string>
+    <string name="shopping_center_detail_2">
+        Centro comercial al aire libre con vistas panorámicas de Morelia. Cuenta con tiendas departamentales y restaurantes de buen nivel.
+    </string>
+    <string name="shopping_center_title_3">Plaza La Huerta</string>
+    <string name="shopping_center_detail_3">
+        Una plaza comercial práctica y accesible, con supermercado, tiendas de servicios y diversas opciones para comer.
+    </string>
+
+</resources>
